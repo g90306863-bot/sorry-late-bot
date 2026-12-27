@@ -1,5 +1,9 @@
 # sorry-late-bot
 
+![make.fun](https://make.fun/badge/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72.svg)
+![rank](https://make.fun/badge/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72/g90306863-bot/sorry-late-bot/rank.svg)
+![reward](https://make.fun/badge/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72/g90306863-bot/sorry-late-bot/reward.svg)
+
 Entry for the make.fun bounty "Sorry I'm Late: the one-line excuse contest":
 https://make.fun/bounty/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72
 
